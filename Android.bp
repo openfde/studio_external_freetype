@@ -72,6 +72,7 @@ cc_defaults {
         "src/psnames/psnames.c",
         "src/raster/raster.c",
         "src/sfnt/sfnt.c",
+        "src/sdf/sdf.c",
         "src/smooth/smooth.c",
         "src/truetype/truetype.c",
         "src/type1/type1.c",
@@ -93,6 +94,8 @@ cc_defaults {
         "-Wno-unused-parameter",
         // Disabling some of modules results in warnings
         "-Wno-unused-variable",
+        // Upstream fixes the compiler warning but not included in ver 2.11.0
+        "-Wno-sometimes-uninitialized",
     ],
 }
 
