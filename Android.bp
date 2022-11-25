@@ -146,3 +146,19 @@ cc_library_static {
     vendor_available: true,
     defaults: ["libft2_defaults"],
 }
+
+filegroup {
+    name: "unused_freetype_files",
+    srcs: [
+      "autogen.sh",
+      "CleanSpec.mk",
+      "CMakeLists.txt",
+      "configure",
+      "Makefile",
+      "meson.build",
+      "meson_options.txt",
+      "modules.cfg",
+      "vms_make.com",
+    ],
+    visibility: ["//visibility:private"],
+}
