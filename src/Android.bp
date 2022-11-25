@@ -1,0 +1,65 @@
+// Copyright (C) 2022 The Android Open Source Project
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+filegroup {
+    name: "unused_freetype_src_files",
+    srcs:[
+      // Makefile are no used.
+      "**/*.mk",
+
+      // Manually excluding unused drivers
+      "bdf/**/*",
+      "cache/**/*",
+      "gxvalid/**/*",
+      "lzw/**/*",
+      "otvalid/**/*",
+      "pcf/**/*",
+      "pfr/**/*",
+      "tools/**/*",
+      "type42/**/*",
+      "winfonts/**/*",
+
+      // Autofit data files are not used.
+      "autofit/afblue.hin",
+      "autofit/afblue.cin",
+      "autofit/afblue.dat",
+
+      // Manually removing unused base files.
+      "base/ftwinfnt.c",
+      "base/md5.c",
+      "base/md5.h",
+      "base/ftsynth.c",
+      "base/ftpfr.c",
+      "base/ftpatent.c",
+      "base/ftotval.c",
+      "base/ftgxval.c",
+      "base/ftcid.c",
+      "base/ftbdf.c",
+
+      // Anything other than gzip/ftgzip.c are not used.
+      "gzip/adler32.c",
+      "gzip/ftzconf.h",
+      "gzip/infblock.c",
+      "gzip/infblock.h",
+      "gzip/infcodes.c",
+      "gzip/infcodes.h",
+      "gzip/inffixed.h",
+      "gzip/inflate.c",
+      "gzip/inftrees.c",
+      "gzip/inftrees.h",
+      "gzip/infutil.c",
+      "gzip/infutil.h",
+    ],
+    visibility: ["//visibility:private"],
+}
