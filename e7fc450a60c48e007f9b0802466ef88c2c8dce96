@@ -16,6 +16,40 @@
       "message": "Hi Bob, Siyamed\n\ncan you take a look?\n\nThank you.",
       "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d44b38d9_39582e99",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-30T15:25:37Z",
+      "side": 1,
+      "message": "Presumably you are breaking these out and making them private because they have different licensing. Could you split up the `license {...}` module above and add a `licenses: [...],` property here to clarify what licenses apply here?",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "926cb07e_851e40dd",
+        "filename": "src/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-30T15:25:37Z",
+      "side": 1,
+      "message": "I believe the introduction of this file will cause a problem for roboleaf. In bazel, I believe it would make the entire src/ subdirectory invisible to the parent.",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
