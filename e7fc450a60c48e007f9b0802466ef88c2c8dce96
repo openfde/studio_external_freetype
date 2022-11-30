@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72237848_4022f1a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-11-30T07:25:29Z",
+      "side": 1,
+      "message": "Hi Bob, Siyamed\n\ncan you take a look?\n\nThank you.",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
