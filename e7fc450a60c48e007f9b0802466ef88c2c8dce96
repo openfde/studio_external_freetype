@@ -35,6 +35,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f07c35b_fde41215",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-12-06T11:15:44Z",
+      "side": 1,
+      "message": "Thank you for your review, Bob. PTAL",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d44b38d9_39582e99",
@@ -54,6 +71,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "54ca819b_03c1f2bf",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-12-06T11:15:44Z",
+      "side": 1,
+      "message": "I didn\u0027t add this filegroup for breaking licenses. Let me explain the background.\n\nIn the FreeType, it is common to include other C source file, e.g. https://cs.android.com/android/platform/superproject/+/master:external/freetype/src/base/ftbase.c\n\nSo, in the FreeType in Android, we have following file types.\n\n1. Source files used explicitly by listed in `srcs`.\n2. Source files used implicitly via include from sources listed in `srcs`\n3. Source files not used. (i.e. can be removed.)\n4. Header files used implicitly via include from sources.\n5. Header files not used (i.e. can be removed.)\n6. Other files (build script, docs, etc) not used. (i.e. can be removed).\n\nHere, I created license notice generator for 1. 2. 4 files.\n\nFor the 3. 5. and 6. the license varies, e.g. public domain, GPL, FTL or Apache 2.\n\nThe motivation here is I want to exclude unused 3. 5. 6. files from build target.\n\nIs this not a proper way of doing this?\n\nThank you.",
+      "parentUuid": "d44b38d9_39582e99",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "926cb07e_851e40dd",
         "filename": "src/Android.bp",
         "patchSetId": 3
@@ -65,6 +100,24 @@
       "writtenOn": "2022-11-30T15:25:37Z",
       "side": 1,
       "message": "I believe the introduction of this file will cause a problem for roboleaf. In bazel, I believe it would make the entire src/ subdirectory invisible to the parent.",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8565d17a_ed5b56a8",
+        "filename": "src/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-12-06T11:15:44Z",
+      "side": 1,
+      "message": "Oh.. okay. I will address when I figured a proper way of hiding these files from the build targets.\n\nThank you.",
+      "parentUuid": "926cb07e_851e40dd",
       "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
