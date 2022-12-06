@@ -89,6 +89,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "df9140f4_434fc55c",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-12-06T18:58:08Z",
+      "side": 1,
+      "message": "Putting the files into a private filegroup guarantees they are unused outside of the current blueprint.\n\nBut we also want to assert the licenses that apply to every file. If we do that, then the Opensource Compliance Tools team can write tooling that makes sure we are in compliance. One of the linters that runs looks for license declarations in file headers and makes sure those licenses appear in the license text.\n\nIf you make the files private and assert nothing about the licenses, that tooling will forever complain about the missing license text. Even though we are not building them into anything, we are distributing them just by putting them on our GoB server.\n\nOn the other hand, if you create a license text for them and declare a license just for the unused files referencing that license text, everything will be complete. Eventually, when the linter sees GPL in the unused file, it will be able to tell that\u0027s only used from the filegroup, and it will see the filegroup\u0027s `licenses: [...]` property references a license that has a license text that includes the GPL text.\n\nBecause that `license {}` won\u0027t be in the `default_applicable_licenses` and none of the other build target will reference it with a `licenses: [...]` property, the build system will not try to enforce the GPL requirements on anything we distribute.",
+      "parentUuid": "54ca819b_03c1f2bf",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "926cb07e_851e40dd",
         "filename": "src/Android.bp",
         "patchSetId": 3
@@ -118,6 +136,24 @@
       "side": 1,
       "message": "Oh.. okay. I will address when I figured a proper way of hiding these files from the build targets.\n\nThank you.",
       "parentUuid": "926cb07e_851e40dd",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3a15e95_d6f233a6",
+        "filename": "src/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-12-06T18:58:08Z",
+      "side": 1,
+      "message": "You can move this filegroup into the Android.bp in the parent directory, and prepend `src/` to each of the globs and file paths.",
+      "parentUuid": "8565d17a_ed5b56a8",
       "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
