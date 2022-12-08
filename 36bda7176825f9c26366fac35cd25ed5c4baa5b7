@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3b6c61d_c89e0ca0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-12-08T10:44:08Z",
+      "side": 1,
+      "message": "Hi, Bob\n\nThank you for teaching me on the VC.\nI hope this meets the OSS licencing requirements.\n\nThank you.",
+      "revId": "36bda7176825f9c26366fac35cd25ed5c4baa5b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
