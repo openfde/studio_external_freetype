@@ -105,6 +105,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "86f41404_5ec25937",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-12-08T09:53:37Z",
+      "side": 1,
+      "message": "Thanks! I uploaded fixed Android.bp in his CL.\n\nhttps://android-review.git.corp.google.com/c/platform/external/freetype/+/2334785",
+      "parentUuid": "df9140f4_434fc55c",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "926cb07e_851e40dd",
@@ -154,6 +172,24 @@
       "side": 1,
       "message": "You can move this filegroup into the Android.bp in the parent directory, and prepend `src/` to each of the globs and file paths.",
       "parentUuid": "8565d17a_ed5b56a8",
+      "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b37080ea_7ea62a21",
+        "filename": "src/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-12-08T09:53:37Z",
+      "side": 1,
+      "message": "Thanks! I put everything into the toplevel Android.bp.\n\nI moved to here.\nhttps://android-review.git.corp.google.com/c/platform/external/freetype/+/2334785",
+      "parentUuid": "c3a15e95_d6f233a6",
       "revId": "e7fc450a60c48e007f9b0802466ef88c2c8dce96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
