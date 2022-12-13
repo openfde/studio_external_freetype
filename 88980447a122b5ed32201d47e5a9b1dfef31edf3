@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e074b4fd_55b00eac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2022-12-13T06:11:04Z",
+      "side": 1,
+      "message": "Thanks Bob!\n\nI added unused pcf files into Android.bp.",
+      "revId": "88980447a122b5ed32201d47e5a9b1dfef31edf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
