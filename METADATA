@@ -9,12 +9,12 @@ third_party {
     type: GIT
     value: "git://git.sv.nongnu.org/freetype/freetype2.git"
   }
-  version: "VER-2-10-4"
+  version: "VER-2-13-0"
   license_type: RESTRICTED
   last_upgrade_date {
-    year: 2020
-    month: 10
-    day: 22
+    year: 2023
+    month: 5
+    day: 29
   }
   security {
       tag: "NVD-CPE2.3:cpe:/a:freetype:freetype:2.10.4"
