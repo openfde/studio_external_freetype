@@ -100,7 +100,10 @@ NO_COPYRIGHT_FILES = [
   "libft2.map.txt",
   "objs/.gitignore",
   "objs/README",
+  "src/gzip/README.freetype",
+  "src/gzip/crc32.h",
   "src/gzip/inffixed.h",
+  "src/gzip/patches/freetype-zlib.diff",
   "src/tools/apinames.c",
   "src/tools/chktrcmp.py",
   "src/tools/cordic.py",
@@ -112,6 +115,7 @@ NO_COPYRIGHT_FILES = [
   "src/tools/test_bbox.c",
   "src/tools/test_trig.c",
   "src/tools/update-copyright",
+  "subprojects/harfbuzz.wrap",
   "subprojects/libpng.wrap",
   "subprojects/zlib.wrap",
   "tests/README.md",
@@ -452,6 +456,10 @@ def is_copyright_line(line: str, path: str) -> bool:
     # Copyright string matches with LegalCopyright key in the RC file.
     return not "LegalCopyright" in line
 
+  if path.endswith("src/gzip/patches/freetype-zlib.diff"):
+    # Copyright string inside patch diff. Ignoring it.
+    return False
+
   return True
 
 
@@ -488,7 +496,10 @@ def do_file(path: str, copyrights: set, no_copyright_files: set):
       i += 1
 
   if not license_found:
-    fatal("License header could not found: %s" % path)
+    if path in no_copyright_files:
+      no_copyright_files.remove(path)
+    else:
+      fatal("License header could not found: %s" % path)
 
 def do_check(path, format):
   if not path.endswith('/'): # make sure the path ends with slash
