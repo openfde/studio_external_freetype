@@ -100,7 +100,6 @@ NO_COPYRIGHT_FILES = [
   "docs/markdown/stylesheets/extra.css",
   "include/freetype/config/ftmodule.h",
   "include/freetype/ftchapters.h",
-  "libft2.map.txt",
   "objs/.gitignore",
   "objs/README",
   "src/gzip/README.freetype",
