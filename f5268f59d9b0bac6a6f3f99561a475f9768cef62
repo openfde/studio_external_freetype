@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74305561_8d9833bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1413436
+      },
+      "writtenOn": "2024-07-23T03:33:45Z",
+      "side": 1,
+      "message": "This change is to re-land removing libft2 from LLNDK-private, as LLNDK-private means nothing from VNDK deprecation.",
+      "revId": "f5268f59d9b0bac6a6f3f99561a475f9768cef62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
