@@ -116,6 +116,9 @@ cc_library {
     name: "libft2",
     defaults: ["libft2_defaults"],
 
+    vendor_available: true,
+    product_available: true,
+
     cflags: [
         // Usually these are defined in include/freetype/config/ftoption.h
         // we have commented them and defined them here to allow for the
@@ -152,10 +155,6 @@ cc_library {
         },
     },
 
-    llndk: {
-        private: true,
-        symbol_file: "libft2.map.txt",
-    },
     sdk_version: "current",
     min_sdk_version: "30",
     apex_available: [
