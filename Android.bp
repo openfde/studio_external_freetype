@@ -62,8 +62,6 @@ cc_library {
     name: "libft2",
     defaults: ["libft2_defaults"],
 
-    llndk_stubs: "libft2.llndk",
-
     cflags: [
         // Usually these are defined in include/freetype/config/ftoption.h
         // we have commented them and defined them here to allow for the
@@ -101,8 +99,8 @@ cc_library {
 }
 
 llndk_library {
-    name: "libft2.llndk",
-    private: true,
+    name: "libft2",
+    vendor_available: false,
     symbol_file: "libft2.map.txt",
     export_include_dirs: ["include"],
 }
